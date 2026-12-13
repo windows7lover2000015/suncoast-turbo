@@ -1,0 +1,17 @@
+CLOUDFLARE PAGES UPLOAD
+
+Do NOT upload the ZIP containing this whole project. It includes TypeScript and
+Wrangler files, so the Cloudflare drag-and-drop uploader will reject it.
+
+Instead, use either option:
+
+1. Open the game preview and click "Cloudflare ZIP" at the top of the screen.
+   Upload the downloaded UPLOAD-THIS-TO-CLOUDFLARE.zip to Cloudflare Pages.
+
+2. Open DOWNLOAD-CLOUDFLARE-ZIP.html in a browser. Click the download button,
+   then upload the downloaded UPLOAD-THIS-TO-CLOUDFLARE.zip to Cloudflare Pages.
+   The helper works offline and does not require Node or Wrangler.
+
+The uploaded ZIP should contain just index.html. You can alternatively drag
+the cloudflare-pages folder into Cloudflare Pages; do not upload this whole
+project folder. PC and mobile controls are included in the same game.
